@@ -12,6 +12,9 @@ export const metadata: Metadata = {
   verification: {
     google: "NCM_9UMRALhBadppRd0m5vDjhuht3kcLHMSbgr_1Ds0",
   },
+  other: {
+    "google-adsense-account": "ca-pub-9234827645030095",
+  },
   openGraph: {
     title: "GAME ZONE - 무료 미니게임 포털",
     description: "반응속도 테스트, 클릭커, 기억력 게임을 한 곳에서 플레이하세요.",
