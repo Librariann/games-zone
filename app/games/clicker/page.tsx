@@ -440,9 +440,9 @@ export default function ClickerGame() {
   return (
     <main className="min-h-screen animated-gradient grid-pattern pt-28 sm:pt-32">
       <div className="flex justify-center gap-8 px-4 lg:px-6">
-        <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
+        {/* <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
           <AdSpace slot="clicker-left-sidebar" size="medium" className="mb-6" />
-        </div>
+        </div> */}
 
         <div className="max-w-5xl flex-1 space-y-16 sm:space-y-20 lg:space-y-24 pb-16">
           <div className="grid lg:grid-cols-3 gap-8 sm:gap-10 lg:gap-12">
@@ -604,9 +604,9 @@ export default function ClickerGame() {
               </div>
               </div>
 
-              <div className="py-8 sm:py-12 mt-8">
+              {/* <div className="py-8 sm:py-12 mt-8">
                 <AdSpace slot="clicker-middle" size="medium" />
-              </div>
+              </div> */}
             </div>
 
             <div className="lg:col-span-1">
@@ -697,14 +697,14 @@ export default function ClickerGame() {
           </div>
           </div>
 
-          <div className="py-8 sm:py-12">
+          {/* <div className="py-8 sm:py-12">
             <AdSpace slot="clicker-bottom" size="large" />
-          </div>
+          </div> */}
         </div>
 
-        <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
+        {/* <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
           <AdSpace slot="clicker-right-sidebar" size="medium" className="mb-6" />
-        </div>
+        </div> */}
       </div>
     </main>
   );

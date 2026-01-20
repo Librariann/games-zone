@@ -41,9 +41,9 @@ export default function Home() {
   return (
     <main className="min-h-screen animated-gradient grid-pattern pt-28 sm:pt-32">
       <div className="flex justify-center gap-8 px-4 lg:px-6">
-        <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
+        {/* <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
           <AdSpace slot="home-left-sidebar" size="medium" className="mb-6" />
-        </div>
+        </div> */}
 
         <div className="max-w-4xl flex-1">
           <section className="px-4 pt-8 text-center mb-24">
@@ -124,9 +124,9 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="px-4">
+          {/* <div className="px-4">
             <AdSpace slot="home-middle" size="large" />
-          </div>
+          </div> */}
 
           <div className="px-4 pt-32 pb-16">
         <div className="glass-strong rounded-3xl p-12 sm:p-16 md:p-20 lg:p-24 relative overflow-hidden">
@@ -159,14 +159,14 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="px-4 pb-16">
+          {/* <div className="px-4 pb-16">
             <AdSpace slot="home-bottom" size="large" />
-          </div>
+          </div> */}
         </div>
 
-        <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
+        {/* <div className="hidden xl:block w-48 flex-shrink-0 sticky top-28 self-start pt-4">
           <AdSpace slot="home-right-sidebar" size="medium" className="mb-6" />
-        </div>
+        </div> */}
       </div>
 
       <footer className="border-t border-[var(--glass-border)] bg-[var(--bg-secondary)]/50 backdrop-blur-sm mt-20 sm:mt-24">
